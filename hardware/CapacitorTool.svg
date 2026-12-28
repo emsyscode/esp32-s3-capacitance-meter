@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1110" viewBox="0 0 1600 1110">
+<title>CapacitorTool • Two-range capacitance meter • Rev A</title>
+<desc>ESP32-S3 N16R8 with an ST7789 display. A 3.3 V SN74HC14N oscillator drives GPIO7. Its timing socket accepts discharged capacitors only.</desc>
+<style>
+text{font-family:"Segoe UI",Arial,sans-serif;fill:#162f42;font-size:20px}
+.h{font-size:38px;font-weight:700;letter-spacing:-1px}
+.b{font-weight:700}.s{font-size:17px}.k{font-size:16px;font-weight:700;letter-spacing:1.6px}
+.m{font-family:Consolas,monospace;font-size:20px;font-weight:700}
+.sub{fill:#4a6478}.a{fill:#006f68}.p{fill:#b23b22}.w{fill:white}
+.mid{text-anchor:middle}.end{text-anchor:end}
+path,line,polyline,circle,rect{fill:none;stroke:#19384e;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.sig{stroke:#2d639d}.rc{stroke:#007b71}.hot{stroke:#c74b31}.thin{stroke:#c9d6df;stroke-width:1.5}
+.dot{fill:#007b71;stroke:none}.pin{fill:white}.mod{fill:#f4f8fc;stroke:#244862;stroke-width:2}
+</style>
+<defs>
+ <g id="g"><path d="M0 0v9m-17 0h34m-28 7h22m-16 7h10"/></g>
+ <g id="r"><rect x="-45" y="-10" width="90" height="20" style="fill:#fff"/></g>
+ <g id="gate"><path d="M0 -43v86L81 0Z" style="fill:#e2f5ee"/><circle cx="89" cy="0" r="8" class="pin"/><path d="M16 9h15v-18h14M21 9v-18h10" style="stroke-width:2.4"/></g>
+</defs>
+<rect width="1600" height="1110" style="fill:white;stroke:none"/>
+<text x="54" y="61" class="h">Capacitance meter</text>
+<text x="1546" y="38" class="k end a">CAPACITOR TOOL   /   REV A</text>
+<text x="1546" y="66" class="end sub">Design target   10 pF – 1,000 µF</text>
+<path d="M54 91H1546" class="thin"/>
+<text x="54" y="128" class="k a">01   /   DISPLAY  +  CONTROLLER</text>
+<text x="878" y="128" class="k a">02   /   RANGE  +  ZERO</text>
+<rect x="54" y="155" width="242" height="350" rx="6" class="mod"/>
+<rect x="519" y="155" width="305" height="350" rx="6" class="mod"/>
+<text x="73" y="188" class="b">DS1   ·   ST7789</text>
+<text x="73" y="213" class="s sub">1.9 in   /   320 × 170</text>
+<text x="538" y="188" class="b">A1   ·   ESP32-S3</text>
+<text x="538" y="213" class="s sub">N16R8   /   Native USB-C serial</text>
+<path d="M296 247H519"/><path class="hot" d="M296 280H519"/>
+<path class="sig" d="M296 313H519M296 346H519M296 379H519M296 412H519M296 445H519"/>
+<path class="hot" d="M296 478H519"/>
+<text class="s mid p" x="407" y="471">BACKLIGHT</text>
+<text class="s sub" x="73" y="254">01</text><text class="m end" x="276" y="254">GND</text>
+<text class="s sub" x="73" y="287">02</text><text class="m end" x="276" y="287">VCC</text>
+<text class="s sub" x="73" y="320">03</text><text class="m end" x="276" y="320">SCL</text>
+<text class="s sub" x="73" y="353">04</text><text class="m end" x="276" y="353">SDA</text>
+<text class="s sub" x="73" y="386">05</text><text class="m end" x="276" y="386">RES</text>
+<text class="s sub" x="73" y="419">06</text><text class="m end" x="276" y="419">DC</text>
+<text class="s sub" x="73" y="452">07</text><text class="m end" x="276" y="452">CS</text>
+<text class="s sub" x="73" y="485">08</text><text class="m end" x="276" y="485">BLK</text>
+<text class="m" x="538" y="254">GND</text>
+<text class="m" x="538" y="287">3V3</text>
+<text class="m" x="538" y="320">GPIO12</text>
+<text class="m" x="538" y="353">GPIO11</text>
+<text class="m" x="538" y="386">GPIO8</text>
+<text class="m" x="538" y="419">GPIO9</text>
+<text class="m" x="538" y="452">GPIO10</text>
+<text class="m" x="538" y="485">3V3</text>
+<text class="s mid sub" x="407" y="306">SCK</text>
+<text class="s mid sub" x="407" y="339">MOSI</text>
+<text class="s mid sub" x="407" y="372">RESET</text>
+<text class="s mid sub" x="407" y="405">D / C</text>
+<text class="s mid sub" x="407" y="438">SELECT</text>
+<text class="m end" x="804" y="254">GPIO7</text>
+<text class="m end" x="804" y="320">GPIO15</text>
+<text class="m end" x="804" y="386">GPIO16</text>
+<text class="m end" x="804" y="473">GPIO6</text>
+<path class="sig" d="M824 247H860l12 -15H972l12 15 -12 15H872l-12 -15" style="fill:#edf5fc"/>
+<text x="921" y="254" class="m mid">PULSE</text>
+<text x="878" y="186" class="b">SW1B   ·   Detect</text>
+<text x="878" y="210" class="s sub">GPIO15 / 16 pull-ups</text>
+<path class="sig" d="M824 313H1007M824 379H1007"/>
+<path d="M1092 346H1052M1092 346h36v30"/>
+<use href="#g" x="1128" y="376"/>
+<circle cx="1013" cy="313" r="6" class="pin"/><circle cx="1013" cy="379" r="6" class="pin"/><circle cx="1092" cy="346" r="6" class="pin"/>
+<text x="1031" y="319" class="s">4</text><text x="1031" y="385" class="s">6</text><text x="1087" y="330" class="s">5</text>
+<text x="848" y="303" class="s sub">Large</text><text x="848" y="369" class="s sub">Discharge</text>
+<path d="M824 466H976m6 0 63 -25m10 25h73v9"/><circle cx="982" cy="466" r="6" class="pin"/><circle cx="1055" cy="466" r="6" class="pin"/>
+<use href="#g" x="1128" y="475"/>
+<text class="s b" x="878" y="432">SW2   ·   Zero</text><text x="878" y="494" class="s sub">Normally open • pull-up</text>
+<path d="M1180 155V505" class="thin"/>
+<text x="1212" y="183" class="b">SW1   ·   DPDT</text>
+<text x="1212" y="211" class="s sub">ON – OFF – ON, maintained</text>
+<text x="1212" y="258" class="k a">POSITION</text><text x="1545" y="258" class="k a end">CLOSED PAIRS</text>
+<path d="M1212 271H1546M1212 319H1546M1212 367H1546M1212 415H1546" class="thin"/>
+<text x="1212" y="303" class="b">Large</text><text x="1545" y="303" class="m end">1–2, 4–5</text>
+<text x="1212" y="351" class="b">Small</text><text x="1545" y="351" class="end">Center open</text>
+<text x="1212" y="399" class="b">Discharge</text><text x="1545" y="399" class="m end">2–3, 5–6</text>
+<text x="1212" y="456" class="s sub">Both poles shown in Small.</text>
+<text x="1212" y="483" class="s sub">Check lugs with a continuity meter.</text>
+<text x="54" y="542" class="s sub">On the tested TFT, VCC and BLK share the same 3V3 rail. The backlight stays on while powered. All ground symbols connect to A1 GND.</text>
+<path d="M54 568H1546" class="thin"/>
+<text x="54" y="605" class="k a">03   /   TIMING CIRCUIT</text>
+<text x="1178" y="605" class="k a">04   /   U1 POWER  +  SPARE GATES</text>
+<path d="M1142 628V987" class="thin"/>
+<path class="rc" d="M116 783H465M562 783H756M330 783V650H465M555 650H660V783M330 783V908H416M506 908H551M660 783V875H623M230 783V883"/>
+<use href="#r" x="510" y="650"/><text x="510" y="630" class="b mid">R1   330 kΩ</text>
+<use href="#gate" x="465" y="783"/><use href="#gate" x="756" y="783"/>
+<text x="506" y="719" class="mid b">U1A</text><text x="802" y="719" class="mid b">U1B</text>
+<text x="448" y="771" class="s">1</text><text x="570" y="771" class="s">2</text>
+<text x="737" y="771" class="s">3</text><text x="862" y="771" class="s">4</text>
+<text x="674" y="762" class="s a">FB</text>
+<path class="sig" d="M853 783H899M989 783H1012l12 -16h85l13 16 -13 16h-85l-12 -16"/>
+<use href="#r" x="944" y="783"/><text x="944" y="750" class="mid b">R3   100 Ω</text><text x="1067" y="790" class="m mid">PULSE</text>
+<circle class="dot" cx="230" cy="783" r="6"/><circle class="dot" cx="330" cy="783" r="6"/><circle class="dot" cx="660" cy="783" r="6"/>
+<text x="103" y="696" class="b mid">J1</text><text x="103" y="722" class="s mid sub">Test socket</text>
+<circle cx="103" cy="783" r="13" class="pin"/><circle cx="103" cy="936" r="13" class="pin"/>
+<text x="58" y="790" class="m p">1+</text><text x="58" y="943" class="m">2−</text>
+<path d="M103 949v13M230 896v66m-22 -79h44m-44 13h44"/>
+<use href="#g" x="103" y="962"/><use href="#g" x="230" y="962"/>
+<text x="215" y="766" class="m a">CX</text>
+<text x="214" y="843" class="b end">C2</text><text x="214" y="866" class="s end">47 pF C0G</text>
+<use href="#r" x="461" y="908"/><text x="461" y="881" class="b mid">R2   1 kΩ</text>
+<path d="M551 908h40m32 33h37v21"/><use href="#g" x="660" y="962"/>
+<circle cx="551" cy="908" r="6" class="pin"/><circle cx="617" cy="875" r="6" class="pin"/><circle cx="617" cy="941" r="6" class="pin"/>
+<text x="547" y="890" class="s">2</text><text x="595" y="880" class="s">1</text><text x="595" y="946" class="s">3</text>
+<text x="477" y="969" class="b mid">SW1A   ·   Feedback</text>
+<text x="737" y="874" class="b">Keep CX short</text>
+<text x="737" y="905" class="s sub">Place J1 and C2 next to U1 pin 1.</text>
+<text x="737" y="931" class="s sub">Zero with J1 empty in Small.</text>
+<text x="737" y="957" class="s sub">Keep fingers and SPI wiring away.</text>
+<text x="1178" y="656" class="b">U1   ·   SN74HC14N</text>
+<text x="1178" y="684" class="s sub">DIP-14   /   3.3 V</text>
+<path class="hot" d="M1202 740H1480V782M1202 740v-14m-11 0h22"/>
+<path d="M1202 841H1480V796M1202 841v12m255 -71h46m-46 14h46"/>
+<use href="#g" x="1202" y="853"/>
+<text x="1223" y="730" class="m p">3V3</text>
+<text x="1223" y="768" class="s b">14   VCC</text>
+<text x="1223" y="830" class="s b"> 7    GND</text>
+<text x="1440" y="787" class="end b">C1</text><text x="1440" y="811" class="end s">100 nF</text>
+<text x="1178" y="920" class="s sub">Place C1 beside pins 14 and 7.</text>
+<text x="1178" y="949" class="s b">Ground inputs 5, 9, 11, 13.</text>
+<text x="1178" y="978" class="s b">Leave outputs 6, 8, 10, 12 open.</text>
+<rect x="54" y="1018" width="1492" height="65" rx="4" style="fill:#fff2e6;stroke:none"/>
+<text x="76" y="1058" class="b p">Before insertion</text>
+<text x="257" y="1058">Remove the capacitor from its circuit, discharge externally and verify 0 V. Observe polarity. J1 has no overvoltage protection.</text>
+</svg>

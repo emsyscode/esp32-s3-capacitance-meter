@@ -1,0 +1,4 @@
+build/
+hardware/*
+!hardware/*.svg
+!hardware/*.png
